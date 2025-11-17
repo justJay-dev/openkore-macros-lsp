@@ -1,0 +1,22 @@
+automacro bustest {
+	hook bus_received
+	save message
+	call {
+		log just received $.hookSave0 from busCommands in messenger mode
+	}
+}
+
+automacro test_macro{
+    call {
+        log test_macro called
+    }
+}
+
+macro test_macro2 {
+    call {
+        log test_macro2 called
+        IsInMapAndCoordinate( "prontera", 150, 150, 10 )
+        do sit
+        do autostorage
+    }
+}

@@ -1,0 +1,9 @@
+macro test_simple {
+  log "This is a simple macro"
+  call another_macro
+}
+
+macro another_macro {
+  log "This is another macro"
+  stop
+}

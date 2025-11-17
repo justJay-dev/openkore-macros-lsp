@@ -1,0 +1,9 @@
+macro test_variables {
+  $my_variable = "Hello, World!"
+  log $.my_variable
+  $my_variable = "Changed Value"
+  log $.my_variable
+  
+  $my_number = 123
+  log $.my_number
+}

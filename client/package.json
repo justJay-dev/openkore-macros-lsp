@@ -1,0 +1,38 @@
+{
+  "name": "openkore-macros-lsp-client",
+  "description": "VSCode part of a language server for OpenKore macros.",
+  "author": "justJay",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publisher": "justJay-dev",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onLanguage:openkore-macro"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "openkore-macro",
+        "aliases": [
+          "OpenKore Macro",
+          "openkore-macro"
+        ],
+        "extensions": [
+          ".txt"
+        ],
+        "filenames": [
+          "macros.txt"
+        ]
+      }
+    ]
+  },
+  "dependencies": {
+    "vscode-languageclient": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.81.0"
+  }
+}

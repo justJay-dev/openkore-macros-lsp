@@ -1,0 +1,7 @@
+automacro test_automacro {
+  location prontera
+  hp < 50%
+  call {
+    do sit
+  }
+}
